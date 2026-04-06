@@ -1,0 +1,8 @@
+# 这里的路径一定要写对，建议用这种斜杠 /
+path: D:/yolo/my_data
+train: images/train
+val: images/val
+
+# 类别信息
+names:
+  0: rod
